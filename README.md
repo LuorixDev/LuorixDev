@@ -1,24 +1,116 @@
-# 你好，我是洛元 👋
+<h1 align="center">Hi there, I'm 洛元 👋</h1>
 
-2017 年，我开始折腾 Minecraft 服务器。后来为了让家里的服务跑得更稳，我把二十多个服务迁进了 Proxmox，也一路学起了 Linux、容器和家庭网络。现在我还喜欢给自己常用的设备写软件，小到 ESP32 上的一页中文漫画，大到 Linux 桌面上的视频播放和音频管理。
+<p align="center">
+  <b>📍 浙江宁波 | 👨‍💻 大一学生 | 🧠 全栈工程师 | 🔧 软件开发者</b>
+</p>
 
-我把这些项目的实现过程和踩过的坑写在[洛元（砂纸）的小屋](https://blog.dimeta.top/)。
+<p align="center">
+  <a href="https://blog.dimeta.top" target="_blank">
+    <img src="https://img.shields.io/badge/Blog-blog.dimeta.top-brightgreen?style=flat-square&logo=vercel" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=LuorixDev&label=Profile%20views&color=0e75b6&style=flat-square"/>
+  <img src="https://img.shields.io/github/followers/LuorixDev?label=Followers&style=flat-square" />
+</p>
 
-## 可以从这几个项目逛起
+---
 
-| 项目 | 我用它解决什么问题 |
-| --- | --- |
-| [NovelComicReader](https://github.com/LuorixDev/NovelComicReader) | 在 ESP32 的 2.8 英寸触摸屏上看小说和漫画。我给中文字库做了索引，配合 SD 卡缓存，让常用字的渲染速度达到约 200 字/秒。 |
-| [kde-electron-audio-renamer](https://github.com/LuorixDev/kde-electron-audio-renamer) | 在 KDE 音量面板里分清哪个 Electron 应用正在发声，用 PipeWire 规则修正 Chromium 音频流的名称。 |
-| [WebChatroom](https://github.com/LuorixDev/WebChatroom) | 给博客加一个可以拖动的聊天室。访客能翻看历史消息、按楼层回复，新消息还能通过邮件提醒我。 |
-| [AMLL-YesPlayMusic-Sync](https://github.com/LuorixDev/AMLL-YesPlayMusic-Sync) | 把 YesPlayMusic 的播放进度同步给 AMLL 逐字歌词。切歌、暂停和连接中断后恢复，都要让歌词跟得上音乐。 |
+## 🚀 About Me
 
-## 一次难忘的黑客松
+```yaml
+昵称: 洛元
+所在地: 宁波鄞州, 中国
+年龄: 大一在读 (18 y/o)
+开发经验: 10+ 年 
+定位: 偏实战型全栈工程师、嵌入式开发者、图像处理与系统架构爱好者
+````
 
-在 **AdventureX 2026**，我们四个人用三天做出了 **哔哩学堂**。我们想解决的是用视频自学时常遇到的两个问题：该看哪一期，点开之前又该先学什么？这个项目拿到了 Bilibili 赛道一等奖和度小满赛道二等奖。
+🔹 喜欢探索底层逻辑，偏好设计复杂系统结构与跨领域融合项目。
 
-## 博客选读
+🔹 擅长独立从 0 到 1 构建完整项目，追求系统性与可维护性。（其实是能跑就行
 
-- [把 SVP 接回 bilibili-linux：共享内存补帧与切换恢复](https://blog.dimeta.top/archives/bilibili-linux-svp-frame-interpolation)
-- [在 KDE 里区分多个 Electron 应用的音频流](https://blog.dimeta.top/archives/kde-xia-qu-fen-duo-ge-electron-yin-pin-liu-yong-pipewire-gui-ze-xiu-zheng-chromium-yuan-shu-ju)
-- [在 Arch Linux 上用 Sunshine 串流登录界面，处理多屏触控](https://blog.dimeta.top/archives/arch-linux-sunshine-sddm-x11-multidisplay-touch)
+🔹 正主导/参与多个技术项目（含 ESPNow 漫画阅读器、虚拟桌面系统、自建博客平台等）
+
+🔹 自建家庭服务器 & DevOps 基础设施，持续维护个人开源生态系统。
+
+---
+
+## 🛠️ Tech Stack
+
+| 分类            | 技术栈与掌握情况                                                |
+| ------------- | ------------------------------------------------------- |
+| 💻 编程语言       | Python、C++、JavaScript、TypeScript、Shell、Pascal（早期）       |
+| 🌐 Web 全栈     | Vue.js、FastAPI、HTML/CSS、Flask、Nginx、Markdown 渲染   |
+| 🧩 系统编程       | Linux 用户态 / 内核模块、Win32 API、共享内存通信、ESP32 底层封装            |
+| 📦 嵌入式与硬件     | Arduino / ESP32 / ESPNow、OpenGL 渲染、I²C / SPI、手势识别、陀螺仪算法 |
+| 🧠 AI / 图像处理  | OpenCV、NumPy、Numba、PyTorch 推理部署、字符图像渲染工具                |
+| 🤖 机器人 / 控制   | PID 循线、嵌入式视觉算法、传感器融合、比赛实战经验（RIC）                        |
+| 🛠️ DevOps 运维 | Docker、K8s、KVM、LXC、HAOS、自动部署脚本、NAT穿透、家庭数据中心架构           |
+| 🔐 协议与安全      | MQTT、WebSocket、自研加密协议、QQ协议逆向（NTQQ 插件）                   |
+| 📚 项目管理       | Git / Gitea、自建 CI、持续集成、NAS 权限系统、个人博客与平台维护               |
+| 🧰 工具链        | VSCode、CLion、PlatformIO、QT Creator、PyCharm、Frp、ADB      |
+
+---
+
+## 🌟 Highlighted Projects
+
+📌 **ESPNow 漫画 & 小说阅读器**
+
+> 中文图像高速渲染，文件路由系统，运行于 ESP32 + 2.8寸彩屏设备
+> ⚙️ router 分页设计 · SD 卡缓存 · 中文滚动优化
+
+📌 **NTQQ ↔ Telegram 跨平台桥接机器人**
+
+> 实现多群同步，支持图片、状态通知
+> ⚙️ 模块插件架构
+
+📌 **个人博客系统构建**
+
+> [https://blog.dimeta.top](https://blog.dimeta.top) - Vue + FastAPI 架构，超 30+ 原创文章
+> ⚙️ 数据统计组件 · 完全自部署 · 已备案上线
+
+📌 **虚拟桌面 + AR 多窗口 Demo**
+
+> OpenGL + 陀螺仪 + 四元数换算，创建 3D 虚拟层交互演示系统
+> ⚙️ 手势识别 · 屏幕捕捉 · 高速共享内存通信
+
+📌 **8 年运行的 Minecraft 多整合服务器**
+
+> 自配置 + 插件打包，80+ 整合包，长期维护并提供插件自动更新支持
+
+---
+
+## 🏆 Achievements
+
+* 🥇 **AIIC 全国青少年人工智能挑战赛**
+  金奖（全国一等奖）+ 浙江省一等奖
+* 🥈 宁波市创意编程大赛 二等奖（插件化 QQ 机器人框架）
+* 🏅 CSP-J 信息学竞赛复赛一等奖（Pascal/C++）
+* 🥉 RIC 机器人双人挑战赛宁波市奖项
+* 🏫 多次获得技术类课程 年级段第一
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=LuorixDev&show_icons=true&theme=tokyonight&hide=prs" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuorixDev&layout=compact&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuorixDev&theme=react-dark" />
+</p>
+
+---
+
+## 💬 Let’s Connect
+
+* 🌐 [Blog / 博客](https://blog.dimeta.top)
+* 📦 [公开资源共享区](http://ifengdian.top:5244/)
+* 📮 欢迎通过邮箱/IM联系
+
+---
+
+> 💡 技术可以是工具，也可以是表达世界的方式。
+>
+> 我正在用代码构建属于自己的信息空间，并不断拓展边界。
