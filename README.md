@@ -1,13 +1,13 @@
 <p align="center">
-  <a href="https://github.com/LuorixDev/LuorixDev/blob/main/README.zh-CN.md"><img src="https://img.shields.io/badge/Language-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-0F766E?style=for-the-badge" alt="切换到简体中文" /></a>
+  <a href="https://github.com/LuorixDev/LuorixDev/blob/main/README.en.md"><img src="https://img.shields.io/badge/Language-English-0F766E?style=for-the-badge" alt="Read in English" /></a>
 </p>
 
 > [!IMPORTANT]
-> **Currently seeking internship and job opportunities.** Feel free to reach out via email: [shapaper@126.com](mailto:shapaper@126.com)
+> **目前正在寻求实习和工作机会。** 欢迎通过邮箱联系我：[shapaper@126.com](mailto:shapaper@126.com)
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f766e&height=160&section=header&text=LuorixDev%20%C2%B7%20Luoyuan&fontSize=36&fontColor=ffffff&animation=twinkling&desc=Linux%20Systems%20%C2%B7%20Embedded%20Hardware%20%C2%B7%20Self-Hosted%20Infrastructure&descAlign=50&descAlignY=72" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f766e&height=160&section=header&text=LuorixDev%20%C2%B7%20%E6%B4%9B%E5%85%83&fontSize=36&fontColor=ffffff&animation=twinkling&desc=%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%A1%8C%E9%9D%A2%E5%B7%A5%E7%A8%8B%20%C2%B7%20%E5%B5%8C%E5%85%A5%E5%BC%8F%E4%B8%8E%E7%A1%AC%E4%BB%B6%E9%A9%B1%E5%8A%A8%20%C2%B7%20%E5%85%A8%E6%A0%88%E4%B8%8E%E8%87%AA%E6%89%98%E7%AE%A1%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD&descAlign=50&descAlignY=72" alt="Header Banner" />
 
 <br />
 
@@ -17,7 +17,7 @@
 
 <br />
 
-[🌐 Personal Blog blog.dimeta.top](https://blog.dimeta.top/) · [📦 All Repositories](https://github.com/LuorixDev?tab=repositories) · [🛠️ Tech Stack & Badges](#️-tech-stack--badges) · [🧭 Journey & Experience](#-journey--experience) · [🚀 Projects & Repositories](#-projects--repositories) · [📝 Featured Blog Posts](#-featured-blog-posts)
+[🌐 个人博客 blog.dimeta.top](https://blog.dimeta.top/) · [📦 全部仓库](https://github.com/LuorixDev?tab=repositories) · [🛠️ 技术栈与徽章](#️-技术栈与徽章) · [🧭 成长与经历](#-成长与经历) · [🚀 项目与仓库](#-项目与开源仓库) · [📝 博客精选](#-博客文章精选)
 
 <br />
 
@@ -25,27 +25,27 @@
 
 <br />
 
-<!-- GitHub stats and languages -->
+<!-- GitHub 统计与语言卡片 -->
 <img src="https://github-readme-stats.vercel.app/api?username=LuorixDev&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuorixDev&layout=compact&hide_border=true&langs_count=12" alt="Top Languages" />
 
 </div>
 
-Some repositories live inside organizations and aren't reflected in the stats above!
+部分仓库在组织内～上方未统计哈
 
 ---
 
-## 👋 About Me
+## 👋 关于我
 
-**Luoyuan** (blog pen name: "Luoyuan (Sandpaper)"), originally from Ningbo, Zhejiang, studying Computer Science at Wenzhou-Kean University starting in 2026.
+**洛元**（博客署名「洛元（砂纸）」），来自浙江宁波，2026 年就读于温州肯恩大学计算机科学与技术专业。
 
-Since setting up my first Minecraft server in 2017, I have focused on long-running reliability, service stability, and hardware–software co-design—expanding into Linux system administration, virtualization and container orchestration, home network infrastructure, and embedded development. A parallel track started in 2016 with competitive programming and self-taught software development, later extending to embedded displays, orientation/attitude estimation, robotics, and desktop graphics applications. I tend to diagnose problems from first principles, balancing rapid prototyping with engineering maintainability and documentation.
+自 2017 年搭建首台 Minecraft 服务端起，围绕长期运行、服务稳定性与软硬件协同，逐步拓展至 Linux 系统管理、虚拟化与容器编排、家庭网络基础设施及嵌入式开发；另一条实践主线始于2016年，信息学竞赛与自学软件开发，后延伸至嵌入式显示、姿态解算、机器人与桌面图形软件。日常倾向从底层机制出发分析问题，在完成原型验证的同时兼顾工程可维护性与文档沉淀。
 
 ---
 
-## 🛠️ Tech Stack & Badges
+## 🛠️ 技术栈与徽章
 
-### 🧩 Icon Wall
+### 🧩 图标墙
 
 <p align="left">
   <a href="https://skillicons.dev">
@@ -71,112 +71,107 @@ Since setting up my first Minecraft server in 2017, I have focused on long-runni
   </a>
 </p>
 
-### 📋 Areas of Practice & Tooling
+### 📋 技术接触与实践范围
 
-| Domain | Technologies, Tools & Topics |
+| 方向 | 涉及的技术、工具与专题 |
 | --- | --- |
-| 💻 **Languages** | Scratch, Python, Pascal, C++, C, JavaScript, TypeScript, Shell / Bash, PowerShell, Go, Rust, PHP; early Java modding experience |
-| 🌐 **Web & App Dev** | Vue, Ionic, FastAPI, Flask, SQLAlchemy, SQLite, Redis, HTML / CSS, Markdown rendering, DOMPurify; pagination, polling, heartbeats, approval workflows, email notifications, config persistence, mobile adaptation |
-| 📡 **Messaging, Automation & Networking** | WebSocket, MQTT, RSS, Koishi, QQ–Telegram message bridging, NTQQ plugins, Bilibili notifications, lyrics & playback sync, Nginx dynamic IP resolution, Clash scripts & routing rules, Wake-on-LAN (RTL8125 / NetworkManager / `ethtool` / BIOS & PCI wake), dynamic IP & home fiber |
-| 🖥️ **Linux Desktop, Display & Audio** | Debian, Arch Linux, Ubuntu, KDE Plasma, Wayland, X11, SDDM, GRUB / `systemd-boot` / EFI, environment variable tracing, input methods (`fcitx5`), CJK & emoji font fixes, PipeWire (`wpctl` / stream properties / rules), PulseAudio (`pactl`), NVIDIA / RTX 5070 Ti, Sunshine streaming & virtual displays, multi-monitor & touch coordinate calibration, Proton / Wine, WPS setup, external game libraries & remote wake |
-| 🎬 **Media, Graphics & Frame Interpolation** | OpenCV, OpenGL / PyOpenGL, NumPy, Numba, Pygame, Qt Widgets / Qt 6, Win32 API / DWM, quaternion attitude estimation, shared memory, screen capture, FFmpeg, VapourSynth, SVP / SVPFlow, RIFE Vulkan interpolation, mpv & playback interpolation toggle/recovery |
-| 🔌 **Embedded & Hardware Interaction** | ESP32, ESP-NOW, Arduino, PlatformIO, I²C, SPI, ILI9341, XPT2046, MicroSD, bitmap font indexing & caching, USB HID / `hidraw` / `hidapi`, `udev` rules, hardware sensors & `hwmon`, kernel module compilation, motherboard RGB & AIO waterblock display control, PID line-following & dual-robot challenges |
-| 🏗️ **Virtualization & Infrastructure** | Proxmox VE, KVM, LXC, Docker, Kubernetes, Btrfs, NAS, HAOS, Git / Gitea, self-hosted CI, permission management, memory / Swap / OOM debugging & log analysis |
-| 🧠 **Learning, AI & Engineering Tools** | Youdao dictionary data parsing, AI expansion, printable vocabulary books, voice-to-blog workflows, Playwright automation & offline browser setup, OpenClaw container deployment, ADB tools, VS Code, CLion, Qt Creator, PyCharm, `find`, `fzf`, `TeX` |
+| 💻 **编程语言** | Scratch、Python、Pascal、C++、C、JavaScript、TypeScript、Shell / Bash、PowerShell、Go、Rust、PHP；早期接触 Java 模组开发 |
+| 🌐 **Web 与应用开发** | Vue、Ionic、FastAPI、Flask、SQLAlchemy、SQLite、Redis、HTML / CSS、Markdown 渲染、DOMPurify；涉及分页、轮询、心跳、审批流、邮件通知、配置持久化与移动端适配 |
+| 📡 **消息、自动化与网络** | WebSocket、MQTT、RSS、Koishi、QQ 与 Telegram 消息桥接、NTQQ 插件、Bilibili 推送、歌词与播放状态同步、Nginx 动态 IP 解析、Clash 脚本与分流策略、Wake-on-LAN（RTL8125 / NetworkManager / `ethtool` / BIOS 与 PCI 唤醒）、动态 IP 与家庭光纤 |
+| 🖥️ **Linux 桌面与显示音频** | Debian、Arch Linux、Ubuntu、KDE Plasma、Wayland、X11、SDDM、GRUB / `systemd-boot` / EFI、环境变量定位、输入法（`fcitx5`）、中文字体与表情字形修复、PipeWire（`wpctl` / 流属性 / 规则配置）、PulseAudio（`pactl`）、NVIDIA / RTX 5070 Ti、Sunshine 串流与虚拟显示器、多显示器与触控坐标适配、Proton / Wine、WPS 适配、外置游戏库与远程唤醒 |
+| 🎬 **音视频、图形与补帧** | OpenCV、OpenGL / PyOpenGL、NumPy、Numba、Pygame、Qt Widgets / Qt 6、Win32 API / DWM、四元数姿态解算、共享内存、屏幕捕获、FFmpeg、VapourSynth、SVP / SVPFlow、RIFE Vulkan 插帧、mpv 与播放器补帧切换恢复 |
+| 🔌 **嵌入式与硬件交互** | ESP32、ESP-NOW、Arduino、PlatformIO、I²C、SPI、ILI9341、XPT2046、MicroSD、点阵字库索引与缓存、USB HID / `hidraw` / `hidapi`、`udev` 规则、硬件传感器与 `hwmon`、内核模块编译、主板 RGB 与水冷数显控制、PID 循线与机器人双人挑战赛 |
+| 🏗️ **虚拟化与基础设施** | Proxmox VE、KVM、LXC、Docker、Kubernetes、Btrfs、NAS、HAOS、Git / Gitea、自建 CI、权限控制、内存 / Swap / OOM 排障与日志分析 |
+| 🧠 **学习、AI 与工程工具** | 有道词典数据解析、AI 扩写、可打印单词书、语音对话整理博客、Playwright 自动化与离线浏览器适配、OpenClaw 容器部署、ADB 工具、VS Code、CLion、Qt Creator、PyCharm、`find`、`fzf`、`TeX` |
 
 ---
 
-## 🧭 Journey & Experience
+## 🧭 成长与经历
 
-### 🎓 Education & Academic Background
+### 🎓 教育与学术背景
+* 🏛️ **温州肯恩大学（2026 年入读）**：就读于计算机科学与技术专业，持续开展软件工程、系统运维与跨领域技术实践
+* 🏫 **宁波市鄞州高级中学（2023.09 - 2026.06）**：重高物化技选科，多次获技术课程年级段第一；2024.08 起担任学校创客社社长，参与招新出题与 Python、Vue 及计算机基础教学
 
-* 🏛️ **Wenzhou-Kean University (Enrolled 2026)**: B.S. in Computer Science, continuing hands-on work in software engineering, systems operations, and cross-disciplinary technical projects.
-* 🏫 **Ningbo Yinzhou High School (2023.09 – 2026.06)**: Tracked in Physics, Chemistry, and Technology, ranking first in grade cohort multiple times in technology coursework; served as President of the Maker Club from August 2024, designing recruitment problems and teaching Python, Vue, and computing fundamentals.
+### ⏳ 成长与技术演进脉络
+* 🌱 **小学阶段（2016 - 2020）**：由 Scratch 与《教孩子学编程 Python 语言版》入门编程；加入信息学竞赛校队，连续四年学习 Pascal、C++ 并参加 CSP-J。2017 年起独立研究 Minecraft 服务端并使用回收旧电脑搭建首台服务器；2018 年因竞赛语言迁移转向 C++；高年级阶段开展 OpenCV 人脸识别、ADB 自动化工具、PyOpenGL、邮件中枢、延时摄影改造、Java 模组开发及 Minecraft 皮肤站与账号验证服务搭建
+* ⚙️ **初中阶段（2020 - 2023）**：参与学校电视台与编程校队，完成 11 期约 400 分钟视频剪辑；制作 PID 循线机器人并参加区、市级赛事。开发 OpenCV 视频转字符画与 Bilibili UP 主桌面提醒工具；独立编写 1500+ 行插件化 QQ 机器人框架（服务 7 个群、500+ 用户），获宁波市创意编程大赛二等奖。使用 NumPy、Numba、Pygame 实现多层次光线追踪，学习 Qt Widgets 与 Win32 API / DWM 窗口效果，并通过机器人特长生渠道升入高中
+* 🖥️ **高中阶段（2023 - 2026.06）**：2023 年暑假组装 `i5-12600K`、32 GB 内存与 `Tesla P40` 服务器并部署 Proxmox VE，将 20+ 服务迁入虚拟化环境并接入公网。系统学习 Linux 与容器技术，自行编译加载 `NCT6683` 内核模块并编写开机加载脚本；沿 PVE → LXC → Docker 链路排查高负载内存、Swap 与 OOM 问题，铺设约 25 米光纤构建千兆家庭网络，持续完善 NAS、HAOS 与家庭数据中心。2024 年 5 月重新上线个人博客，同年获 AIIC 竞赛省、国赛一等奖；高二阶段担任创客社社长并开展教学，完成视频批量转码、博客统计与 QQ–Telegram 消息互通，投入 3000+ 行代码完成 AR 虚拟桌面多窗口软件验证，并重构 ESP-NOW 相关项目与阅读器。高二暑假至高三期间入选 AdventureX 2025 赴杭州参与黑客松，再获 CSP-J 浙江省一等奖，并完成有道词典数据解析、AI 扩写与可打印单词书生成工具
+* ⚡ **毕业后与黑客松协作（2026.07）**：参与 AdventureX 2026，四人团队在三天内围绕学习视频筛选与前置知识梳理完成“哔哩学堂”设计与开发，从约 9600 份申请、800 名入选者中获 Bilibili 赛道唯一一等奖与度小满赛道二等奖（团队奖金合计 13,000 元）
 
-### ⏳ Growth & Technical Timeline
-
-* 🌱 **Elementary School (2016 – 2020)**: Started with Scratch and *Teach Your Kids to Code (Python Edition)*; joined the school informatics competition team, studying Pascal and C++ for four years and competing in CSP-J. Explored Minecraft server internals from 2017 and built a first server using a recycled PC; switched to C++ in 2018 for competition alignment; later built OpenCV face recognition, ADB automation tools, PyOpenGL experiments, mail relays, time-lapse camera mods, Java mods, and a Minecraft skin server / auth service.
-* ⚙️ **Middle School (2020 – 2023)**: Worked with the school TV station and programming team, editing 11 episodes (~400 minutes total) of video; built PID line-following robots for district and municipal competitions. Created an OpenCV video-to-ASCII converter and a Bilibili creator desktop notifier; wrote a 1,500+ line plugin-based QQ bot framework (serving 7 groups and 500+ users), winning Second Prize at the Ningbo Creative Programming Competition. Implemented multi-bounce ray tracing with NumPy, Numba, and Pygame, explored Qt Widgets and Win32 API / DWM window effects, and entered high school via the robotics specialty track.
-* 🖥️ **High School (2023 – 2026.06)**: In summer 2023, built a server (`i5-12600K`, 32 GB RAM, `Tesla P40`) with Proxmox VE, migrating 20+ services into virtualization with public access. Studied Linux and containers deeply, compiled and loaded the `NCT6683` kernel module with boot scripts, debugged high-load memory, Swap, and OOM issues across PVE → LXC → Docker, ran ~25m of fiber for a gigabit home network, and expanded NAS, HAOS, and home data center setups. Relaunched my personal blog in May 2024 and won First Prize at both the provincial and national AIIC competitions that year. In Grade 11, led the Maker Club and taught classes, built batch video transcoding, blog analytics, and QQ–Telegram bridging, wrote 3,000+ lines of code validating a multi-window AR virtual desktop prototype, and refactored ESP-NOW projects and readers. Between summer 2025 and Grade 12, attended AdventureX 2025 in Hangzhou, won First Prize in Zhejiang Province at CSP-J, and built tools for parsing Youdao dictionary data, AI expansion, and generating printable wordbooks.
-* ⚡ **Post-Graduation & Hackathon Collaboration (2026.07)**: Competed at AdventureX 2026 with a four-person team, building "Bilibili Xue Tang" in three days around learning-video curation and prerequisite knowledge mapping—winning the sole First Prize in the Bilibili track and Second Prize in the Du Xiaoman track out of ~9,600 applicants and 800 participants (13,000 RMB total team prize).
-
-### 🏆 Awards & Competitions
-
-* 🥇 **AdventureX 2026 ("Bilibili Xue Tang")**: Four-person team project; sole First Prize in the Bilibili track and Second Prize in the Du Xiaoman track (13,000 RMB total team prize).
-* 🚀 **AdventureX 2025**: Selected participant in Hangzhou for team collaboration and technical prototyping.
-* 🥇 **AIIC National Youth Artificial Intelligence Innovation Challenge (2024)**: National First Prize (Gold) and Zhejiang Provincial First Prize.
-* 🏅 **CSP-J (Certified Software Professional Junior)**: Multiple rounds during elementary school; First Prize in Zhejiang Province during high school.
-* 🥈 **Ningbo Creative Programming Competition (2022)**: Second Prize for a custom plugin-based QQ bot framework.
-* 🤖 **RIC Dual-Robot Challenge (2024)**: Municipal award in Ningbo, building on district and municipal PID line-following competitions in middle school.
+### 🏆 荣誉与赛事记录
+* 🥇 **AdventureX 2026（“哔哩学堂”）**：四人团队项目，获 Bilibili 赛道唯一一等奖、度小满赛道二等奖，团队奖金合计 13,000 元
+* 🚀 **AdventureX 2025**：入选并赴杭州参加黑客松，参与组队协作与技术方案研讨
+* 🥇 **AIIC 全国青少年人工智能创新挑战赛（2024）**：获全国一等奖（金奖）及浙江省一等奖
+* 🏅 **CSP-J 信息学竞赛**：小学阶段连续参与训练与复赛，高中阶段获浙江省一等奖
+* 🥈 **宁波市创意编程大赛（2022）**：自研插件化 QQ 机器人框架获二等奖
+* 🤖 **RIC 机器人双人挑战赛（2024）**：获宁波市赛区奖项；初中阶段亦参与区、市级 PID 循线机器人比赛
 
 ---
 
-## 🚀 Projects & Repositories
+## 🚀 项目与开源仓库
 
-### ✨ Featured Projects
+### ✨ 重点项目与代表作品
+* 📖 **[NovelComicReader](https://github.com/LuorixDev/NovelComicReader)**（C++）— 面向 ESP32、2.8 英寸 ILI9341 屏幕与 XPT2046 触控模块的阅读器，支持模块化页面路由、文件浏览、漫画分页与触控交互；设计中文点阵字库索引与 SD 卡高速缓存，在运行时内存缓存命中时常用字渲染可达约 **200+ 字/秒**；亦参与相关 ESP-NOW 小纸条项目开发（相关 Bilibili 播放量累计 50 万+）
+* 🔔 **[Venera-Sub-Alert](https://github.com/LuorixDev/Venera-Sub-Alert)**（Python / FastAPI / Vue / WebSocket / Docker）— 面向漫画阅读器的订阅管理与更新提醒 Web UI，提供收藏展示、自动检查、邮件提醒、WebSocket 实时输出广播、任务状态恢复、封面缓存、Base64 邮件内嵌与配置持久化，并解决无桌面 Linux、GTK、Xvfb、Docker 挂载与跨文件系统 rename 等部署问题
+* 💬 **[WebChatroom](https://github.com/LuorixDev/WebChatroom)**（Python / Flask / SQLAlchemy / SQLite / JavaScript）— 多房间网页聊天室与可拖拽网页组件，支持分页历史消息、轮询更新、心跳在线统计、Markdown、管理员新消息邮件提醒、楼层回复通知、聊天室创建审批、图片与内容安全、`DOMPurify` 防 XSS 及移动端响应式适配
+* 🎵 **[AMLL-YesPlayMusic-Sync](https://github.com/LuorixDev/AMLL-YesPlayMusic-Sync)**（Python / WebSocket / aiohttp）— 将 YesPlayMusic 播放器曲目、封面、进度、音量与状态同步至 AMLL 逐字歌词服务，支持 WebSocket 断线重连、播放进度平滑与跨 Linux / Windows / Android 容器环境适配
+* 🥽 **AR 虚拟桌面多窗口 Demo** — 自行实现陀螺仪姿态计算、四元数换算、屏幕捕捉与 OpenGL 渲染，通过共享内存与手势交互验证 3D AR 虚拟窗口环境（完整 AR 眼镜构想仍在探索阶段）
+* 🏠 **Minecraft 与家庭基础设施** — 持续 8+ 年维护多整合包 Minecraft 服务端（80+ 整合包与插件化自动管理）；2023 年将 20+ 服务迁入虚拟化环境，维护 NAS、HAOS、GPU 相关服务、家庭网络与内核模块编译适配
 
-* 📖 **[NovelComicReader](https://github.com/LuorixDev/NovelComicReader)** (C++) — E-reader for ESP32 with a 2.8" ILI9341 display and XPT2046 touch controller, featuring modular page routing, file browsing, comic pagination, and touch interaction. Designed a Chinese bitmap font index and high-speed SD card cache, reaching **200+ characters/sec** for common characters on RAM cache hits; also contributed to related ESP-NOW note projects (500k+ combined Bilibili views).
-* 🔔 **[Venera-Sub-Alert](https://github.com/LuorixDev/Venera-Sub-Alert)** (Python / FastAPI / Vue / WebSocket / Docker) — Subscription and update-alert Web UI for comic readers, supporting favorites display, automated checks, email alerts, real-time WebSocket log broadcasting, task state recovery, cover caching, Base64 inline email images, and persistent config—solving headless Linux, GTK, Xvfb, Docker mount, and cross-filesystem `rename` deployment issues.
-* 💬 **[WebChatroom](https://github.com/LuorixDev/WebChatroom)** (Python / Flask / SQLAlchemy / SQLite / JavaScript) — Multi-room web chatroom and draggable web widgets with paginated history, polling updates, heartbeat online counts, Markdown, admin email alerts on new messages, reply notifications, room creation approval, media/content safety, `DOMPurify` XSS protection, and responsive mobile layout.
-* 🎵 **[AMLL-YesPlayMusic-Sync](https://github.com/LuorixDev/AMLL-YesPlayMusic-Sync)** (Python / WebSocket / aiohttp) — Syncs YesPlayMusic track metadata, cover art, playback position, volume, and state to AMLL syllable-synced lyrics services, with WebSocket auto-reconnect, smooth progress interpolation, and cross-platform support across Linux, Windows, and Android containers.
-* 🥽 **AR Virtual Desktop Multi-Window Demo** — Custom gyroscope orientation math, quaternion conversions, screen capture, and OpenGL rendering using shared memory and gesture interaction to validate a 3D AR virtual window environment (full AR glasses concepts remain in early exploration).
-* 🏠 **Minecraft & Home Infrastructure** — Maintained multi-modpack Minecraft servers for 8+ years (80+ modpacks and plugin-driven automation); migrated 20+ services into virtualization in 2023 alongside NAS, HAOS, GPU workloads, home networking, and kernel module builds.
+### 📂 非 Fork 公开仓库（25 个）
 
-### 📂 Non-Fork Public Repositories (25)
-
-| Repository | Primary Language | Description |
+| 仓库 | 仓库主语言 | 说明 |
 | --- | --- | --- |
-| [AIComicSearch](https://github.com/LuorixDev/AIComicSearch) | Python | Public repository |
-| [AiPiHub](https://github.com/LuorixDev/AiPiHub) | Unspecified | An AI API manager software |
-| [amll-ttml-db-auto-mirror](https://github.com/LuorixDev/amll-ttml-db-auto-mirror) | Python | Automated mirror for `amll-ttml-db` |
-| [AMLL-YesPlayMusic-Sync](https://github.com/LuorixDev/AMLL-YesPlayMusic-Sync) | Python | YesPlayMusic to AMLL lyrics playback sync tool |
-| [Bambu_Web_View](https://github.com/LuorixDev/Bambu_Web_View) | Unspecified | Public repository |
-| [Bilibilitoqq](https://github.com/LuorixDev/Bilibilitoqq) | Python | Public repository |
-| [Bilibili_imitate](https://github.com/LuorixDev/Bilibili_imitate) | HTML | Public repository |
-| [check_available_videos](https://github.com/LuorixDev/check_available_videos) | Python | Scans and validates video files and `.bc` files, cleaning up unplayable videos |
-| [ClashVerge_UsefulScript](https://github.com/LuorixDev/ClashVerge_UsefulScript) | JavaScript | Clash Verge multi-provider scripts for per-site country nodes and keyword lookup |
-| [codex-portable](https://github.com/LuorixDev/codex-portable) | Rust | Portable project-scoped OpenAI Codex build for Linux with isolated config and data |
-| [colorful-rgb-lab](https://github.com/LuorixDev/colorful-rgb-lab) | C++ | Hardware RGB lighting control experiments |
-| [esp_ddns](https://github.com/LuorixDev/esp_ddns) | C++ | Dynamic DNS utilities for ESP platforms |
-| [fk360el-linux](https://github.com/LuorixDev/fk360el-linux) | Python | Unofficial Linux userspace driver for the FK360 EL ARGB USB display |
-| [hole-punch-test](https://github.com/LuorixDev/hole-punch-test) | Python | Dual-stack IPv4/IPv6 NAT hole-punching experiments, Chinese TUI, P2P chat/file transfer, and diagnostics |
-| [kde-electron-audio-renamer](https://github.com/LuorixDev/kde-electron-audio-renamer) | Shell | Automatically distinguishes Chromium-based Electron audio streams in KDE Plasma |
-| [LuorixDev](https://github.com/LuorixDev/LuorixDev) | Unspecified | Profile repository |
-| [mcservertoqq](https://github.com/LuorixDev/mcservertoqq) | Python | Public repository |
-| [MetaID](https://github.com/LuorixDev/MetaID) | Vue | Public repository |
-| [Mindora-webui](https://github.com/LuorixDev/Mindora-webui) | Vue | Public repository |
-| [NovelComicReader](https://github.com/LuorixDev/NovelComicReader) | C++ | ESP-based novel and comic reader |
-| [Shapaper-Scriptio-user-scripts](https://github.com/LuorixDev/Shapaper-Scriptio-user-scripts) | JavaScript | Scriptio user scripts |
-| [Venera-Sub-Alert](https://github.com/LuorixDev/Venera-Sub-Alert) | Python | Comic subscription alerts and Web UI |
-| [WebChatroom](https://github.com/LuorixDev/WebChatroom) | Python | Multi-room web chatroom |
-| [xboard-node-quality](https://github.com/LuorixDev/xboard-node-quality) | Shell | XBoard node status extension with built-in quality checks, history, and Go Agent |
-| [YoudaoDict-BetterWordBook](https://github.com/LuorixDev/YoudaoDict-BetterWordBook) | Python | Enhances Youdao custom wordbooks and generates printable vocabulary books |
+| [AIComicSearch](https://github.com/LuorixDev/AIComicSearch) | Python | 公开仓库 |
+| [AiPiHub](https://github.com/LuorixDev/AiPiHub) | 未标注 | An Ai API manager software |
+| [amll-ttml-db-auto-mirror](https://github.com/LuorixDev/amll-ttml-db-auto-mirror) | Python | `amll-ttml-db` 自动镜像站 |
+| [AMLL-YesPlayMusic-Sync](https://github.com/LuorixDev/AMLL-YesPlayMusic-Sync) | Python | YesPlayMusic 与 AMLL 歌词状态同步工具 |
+| [Bambu_Web_View](https://github.com/LuorixDev/Bambu_Web_View) | 未标注 | 公开仓库 |
+| [Bilibilitoqq](https://github.com/LuorixDev/Bilibilitoqq) | Python | 公开仓库 |
+| [Bilibili_imitate](https://github.com/LuorixDev/Bilibili_imitate) | HTML | 公开仓库 |
+| [check_available_videos](https://github.com/LuorixDev/check_available_videos) | Python | 扫描校验目录下视频文件与 `.bc` 文件，清理不可播放视频 |
+| [ClashVerge_UsefulScript](https://github.com/LuorixDev/ClashVerge_UsefulScript) | JavaScript | Clash Verge 多机场按网站设国家节点与关键词查找脚本 |
+| [codex-portable](https://github.com/LuorixDev/codex-portable) | Rust | 面向 Linux 的便携式项目级 OpenAI Codex 构建，隔离配置与数据 |
+| [colorful-rgb-lab](https://github.com/LuorixDev/colorful-rgb-lab) | C++ | 硬件灯光控制相关仓库 |
+| [esp_ddns](https://github.com/LuorixDev/esp_ddns) | C++ | ESP 平台动态 DNS 相关仓库 |
+| [fk360el-linux](https://github.com/LuorixDev/fk360el-linux) | Python | 非官方的 FK360 EL ARGB USB 显示屏 Linux 用户态驱动 |
+| [hole-punch-test](https://github.com/LuorixDev/hole-punch-test) | Python | 双端 IPv4/IPv6 穿透实验、中文 TUI、P2P 聊天/文件传输与诊断 |
+| [kde-electron-audio-renamer](https://github.com/LuorixDev/kde-electron-audio-renamer) | Shell | 在 KDE Plasma 中自动区分基于 Chromium 的 Electron 音频流 |
+| [LuorixDev](https://github.com/LuorixDev/LuorixDev) | 未标注 | 个人主页仓库 |
+| [mcservertoqq](https://github.com/LuorixDev/mcservertoqq) | Python | 公开仓库 |
+| [MetaID](https://github.com/LuorixDev/MetaID) | Vue | 公开仓库 |
+| [Mindora-webui](https://github.com/LuorixDev/Mindora-webui) | Vue | 公开仓库 |
+| [NovelComicReader](https://github.com/LuorixDev/NovelComicReader) | C++ | 基于 ESP 的小说/漫画阅读器 |
+| [Shapaper-Scriptio-user-scripts](https://github.com/LuorixDev/Shapaper-Scriptio-user-scripts) | JavaScript | Scriptio 用户脚本 |
+| [Venera-Sub-Alert](https://github.com/LuorixDev/Venera-Sub-Alert) | Python | 漫画订阅提醒与 Web UI |
+| [WebChatroom](https://github.com/LuorixDev/WebChatroom) | Python | 多房间网页聊天室 |
+| [xboard-node-quality](https://github.com/LuorixDev/xboard-node-quality) | Shell | XBoard 节点状态扩展：内嵌质量监测、历史记录与 Go Agent |
+| [YoudaoDict-BetterWordBook](https://github.com/LuorixDev/YoudaoDict-BetterWordBook) | Python | 增强有道词典自定义单词本并生成可打印单词书 |
 
-### 🔀 Public Forked Repositories (16)
-
-`amll-player`, `applemusic-like-lyrics`, `bilibili-linux`, `ChinaTextbook`, `dht-store`, `metrics`, `ScriptioScripts`, `silk-v3-decoder`, `speech-kit-obsidian-plugin`, `sub2api`, `Tally`, `venera-configs`, `WebKit`, `webrtc-streamer`, `webrtc-streamer-html`, `YesPlayMusic`.
-
----
-
-## 🎮 Games, Hardware & Notes
-
-* 🕹️ **Minecraft & Community Ecosystem**: Centered around Minecraft—long-term maintenance of servers, modpacks, mods, plugins, skin servers, account authentication, and community operations, alongside systems/building games like *Raft*, *Cities: Skylines*, *Factorio*, and *Subnautica*.
-* 🔧 **Hardware & System Experiments**: Reusing legacy hardware, assembling virtualization hosts, laying home fiber, tinkering with smartwatches, multi-device Bluetooth audio, Linux external game libraries, game streaming, virtual displays, and Wake-on-LAN.
-* 📚 **Media & Technical Notes**: School TV and programming-team video editing and campus science fairs; authored high-school physics problems with solutions archived in Markdown, TeX, and PDF.
+### 🔀 公开 Fork 仓库（16 个）
+`amll-player`、`applemusic-like-lyrics`、`bilibili-linux`、`ChinaTextbook`、`dht-store`、`metrics`、`ScriptioScripts`、`silk-v3-decoder`、`speech-kit-obsidian-plugin`、`sub2api`、`Tally`、`venera-configs`、`WebKit`、`webrtc-streamer`、`webrtc-streamer-html`、`YesPlayMusic`。
 
 ---
 
-## 📝 Featured Blog Posts
+## 🎮 游戏、设备与技术记录
 
-* ⚙️ [Pinning CPU Cores in PVE LXC](https://blog.dimeta.top/archives/pve-lxcbang-ding-he-xin) — CPU core pinning and resource isolation practices for virtualization containers.
-* 🔐 [Enabling TUN in Unprivileged PVE LXC Containers](https://blog.dimeta.top/archives/pve-lxcwu-te-quan-rong-qi-kai-qi-tunde-tong-yong-fang-fa) — General approaches to enabling TUN devices inside unprivileged LXC containers.
-* 🌐 [Resolving Dynamic Backend IPs in Nginx](https://blog.dimeta.top/archives/nginxru-he-jie-xi-hou-duan-dong-tai-ip) — Nginx reverse-proxy configurations for dynamic upstream addresses.
-* 🐳 [Debugging an OOM Process Kill in Docker](https://blog.dimeta.top/archives/007f4b1e-552b-4359-8ca7-a7e36cdfb670) — Postmortem on container memory limits and OOM kills at runtime.
-* 🔍 [Tracing Where Environment Variables Come From in Linux](https://blog.dimeta.top/archives/ding-wei-linuxxia-huan-jing-bian-liang-lai-zi-na-ge-wen-jian) — Methods for pinpointing environment variable sources across Linux sessions and script chains.
+* 🕹️ **Minecraft 与社区生态**：核心围绕 Minecraft 展开，长期维护服务端、整合包、模组、插件、皮肤站、账号验证与社群运营，也体验过《木筏求生》《都市：天际线》《异星工厂》《深海迷航》等偏系统/建造类游戏
+* 🔧 **设备与系统实验**：涉及旧机复用、虚拟化主机组装、家庭光纤铺设、智能手表调试、蓝牙耳机多设备连接、Linux 外置游戏库、游戏串流、虚拟屏幕与远程唤醒
+* 📚 **创作与技术笔记**：曾参与学校电视台与编程校队剪辑制作，参与校园科技节；高中阶段编写物理题及解析（保留 Markdown、TeX 与 PDF 版本）
 
 ---
 
-## 🔗 Links
+## 📝 博客文章精选
+
+* ⚙️ [PVE LXC绑定核心](https://blog.dimeta.top/archives/pve-lxcbang-ding-he-xin) — 虚拟化容器 CPU 核心绑定与资源隔离实践
+* 🔐 [Pve Lxc无特权容器开启Tun的通用方法](https://blog.dimeta.top/archives/pve-lxcwu-te-quan-rong-qi-kai-qi-tunde-tong-yong-fang-fa) — 无特权 LXC 环境下启用 TUN 设备的通用配置思路
+* 🌐 [Nginx如何解析后端动态IP](https://blog.dimeta.top/archives/nginxru-he-jie-xi-hou-duan-dong-tai-ip) — 应对动态上游地址的 Nginx 反向代理配置方案
+* 🐳 [记录一次docker环境下的内存溢出杀进程](https://blog.dimeta.top/archives/007f4b1e-552b-4359-8ca7-a7e36cdfb670) — Docker 运行时内存超限与进程被杀的排查复盘
+* 🔍 [定位Linux下环境变量来自哪个文件](https://blog.dimeta.top/archives/ding-wei-linuxxia-huan-jing-bian-liang-lai-zi-na-ge-wen-jian) — 梳理 Linux 会话与脚本链路中的环境变量来源定位方法
+
+---
+
+## 🔗 链接
 
 * 🌐 **Blog**: [https://blog.dimeta.top/](https://blog.dimeta.top/)
 * 🐙 **GitHub**: [https://github.com/LuorixDev](https://github.com/LuorixDev)
